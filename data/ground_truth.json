@@ -1,0 +1,441 @@
+{
+  "application": "Sketch-Based Architectural & Landmark Image Retrieval (5 Confusable Classes)",
+  "similarity_criterion": "Cùng loại công trình/chi tiết kiến trúc tương ứng với nét phác thảo đầu vào",
+  "gallery_size": 50,
+  "num_queries": 10,
+  "num_classes": 5,
+  "queries": {
+    "q_01.png": {
+      "query_id": "q_01",
+      "class_name": "cabin",
+      "class_vi": "Nhà gỗ",
+      "similarity_group": "Nhóm 2: Khung cửa & mặt tiền gỗ (door-cabin)",
+      "split2_status": "unseen",
+      "relevant_ids": [
+        "img_006",
+        "img_021",
+        "img_024",
+        "img_025",
+        "img_030",
+        "img_031",
+        "img_034",
+        "img_036",
+        "img_037",
+        "img_050"
+      ],
+      "relevant_files": [
+        "img_006.jpg",
+        "img_021.jpg",
+        "img_024.jpg",
+        "img_025.jpg",
+        "img_030.jpg",
+        "img_031.jpg",
+        "img_034.jpg",
+        "img_036.jpg",
+        "img_037.jpg",
+        "img_050.jpg"
+      ]
+    },
+    "q_02.png": {
+      "query_id": "q_02",
+      "class_name": "door",
+      "class_vi": "Cánh cửa",
+      "similarity_group": "Nhóm 2: Khung cửa & mặt tiền gỗ (door-cabin)",
+      "split2_status": "unseen",
+      "relevant_ids": [
+        "img_011",
+        "img_015",
+        "img_016",
+        "img_019",
+        "img_023",
+        "img_026",
+        "img_032",
+        "img_033",
+        "img_040",
+        "img_042"
+      ],
+      "relevant_files": [
+        "img_011.jpg",
+        "img_015.jpg",
+        "img_016.jpg",
+        "img_019.jpg",
+        "img_023.jpg",
+        "img_026.jpg",
+        "img_032.jpg",
+        "img_033.jpg",
+        "img_040.jpg",
+        "img_042.jpg"
+      ]
+    },
+    "q_03.png": {
+      "query_id": "q_03",
+      "class_name": "skyscraper",
+      "class_vi": "Tòa nhà chọc trời",
+      "similarity_group": "Nhóm 1: Kiến trúc cao tầng / tháp (castle-skyscraper-church)",
+      "split2_status": "unseen",
+      "relevant_ids": [
+        "img_003",
+        "img_004",
+        "img_010",
+        "img_013",
+        "img_017",
+        "img_022",
+        "img_035",
+        "img_045",
+        "img_046",
+        "img_047"
+      ],
+      "relevant_files": [
+        "img_003.jpg",
+        "img_004.jpg",
+        "img_010.jpg",
+        "img_013.jpg",
+        "img_017.jpg",
+        "img_022.jpg",
+        "img_035.jpg",
+        "img_045.jpg",
+        "img_046.jpg",
+        "img_047.jpg"
+      ]
+    },
+    "q_04.png": {
+      "query_id": "q_04",
+      "class_name": "church",
+      "class_vi": "Nhà thờ",
+      "similarity_group": "Nhóm 1: Kiến trúc cao tầng / tháp (castle-skyscraper-church)",
+      "split2_status": "seen",
+      "relevant_ids": [
+        "img_001",
+        "img_002",
+        "img_007",
+        "img_009",
+        "img_012",
+        "img_018",
+        "img_027",
+        "img_028",
+        "img_029",
+        "img_039"
+      ],
+      "relevant_files": [
+        "img_001.jpg",
+        "img_002.jpg",
+        "img_007.jpg",
+        "img_009.jpg",
+        "img_012.jpg",
+        "img_018.jpg",
+        "img_027.jpg",
+        "img_028.jpg",
+        "img_029.jpg",
+        "img_039.jpg"
+      ]
+    },
+    "q_05.png": {
+      "query_id": "q_05",
+      "class_name": "skyscraper",
+      "class_vi": "Tòa nhà chọc trời",
+      "similarity_group": "Nhóm 1: Kiến trúc cao tầng / tháp (castle-skyscraper-church)",
+      "split2_status": "unseen",
+      "relevant_ids": [
+        "img_003",
+        "img_004",
+        "img_010",
+        "img_013",
+        "img_017",
+        "img_022",
+        "img_035",
+        "img_045",
+        "img_046",
+        "img_047"
+      ],
+      "relevant_files": [
+        "img_003.jpg",
+        "img_004.jpg",
+        "img_010.jpg",
+        "img_013.jpg",
+        "img_017.jpg",
+        "img_022.jpg",
+        "img_035.jpg",
+        "img_045.jpg",
+        "img_046.jpg",
+        "img_047.jpg"
+      ]
+    },
+    "q_06.png": {
+      "query_id": "q_06",
+      "class_name": "church",
+      "class_vi": "Nhà thờ",
+      "similarity_group": "Nhóm 1: Kiến trúc cao tầng / tháp (castle-skyscraper-church)",
+      "split2_status": "seen",
+      "relevant_ids": [
+        "img_001",
+        "img_002",
+        "img_007",
+        "img_009",
+        "img_012",
+        "img_018",
+        "img_027",
+        "img_028",
+        "img_029",
+        "img_039"
+      ],
+      "relevant_files": [
+        "img_001.jpg",
+        "img_002.jpg",
+        "img_007.jpg",
+        "img_009.jpg",
+        "img_012.jpg",
+        "img_018.jpg",
+        "img_027.jpg",
+        "img_028.jpg",
+        "img_029.jpg",
+        "img_039.jpg"
+      ]
+    },
+    "q_07.png": {
+      "query_id": "q_07",
+      "class_name": "castle",
+      "class_vi": "Lâu đài",
+      "similarity_group": "Nhóm 1: Kiến trúc cao tầng / tháp (castle-skyscraper-church)",
+      "split2_status": "seen",
+      "relevant_ids": [
+        "img_005",
+        "img_008",
+        "img_014",
+        "img_020",
+        "img_038",
+        "img_041",
+        "img_043",
+        "img_044",
+        "img_048",
+        "img_049"
+      ],
+      "relevant_files": [
+        "img_005.jpg",
+        "img_008.jpg",
+        "img_014.jpg",
+        "img_020.jpg",
+        "img_038.jpg",
+        "img_041.jpg",
+        "img_043.jpg",
+        "img_044.jpg",
+        "img_048.jpg",
+        "img_049.jpg"
+      ]
+    },
+    "q_08.png": {
+      "query_id": "q_08",
+      "class_name": "door",
+      "class_vi": "Cánh cửa",
+      "similarity_group": "Nhóm 2: Khung cửa & mặt tiền gỗ (door-cabin)",
+      "split2_status": "unseen",
+      "relevant_ids": [
+        "img_011",
+        "img_015",
+        "img_016",
+        "img_019",
+        "img_023",
+        "img_026",
+        "img_032",
+        "img_033",
+        "img_040",
+        "img_042"
+      ],
+      "relevant_files": [
+        "img_011.jpg",
+        "img_015.jpg",
+        "img_016.jpg",
+        "img_019.jpg",
+        "img_023.jpg",
+        "img_026.jpg",
+        "img_032.jpg",
+        "img_033.jpg",
+        "img_040.jpg",
+        "img_042.jpg"
+      ]
+    },
+    "q_09.png": {
+      "query_id": "q_09",
+      "class_name": "castle",
+      "class_vi": "Lâu đài",
+      "similarity_group": "Nhóm 1: Kiến trúc cao tầng / tháp (castle-skyscraper-church)",
+      "split2_status": "seen",
+      "relevant_ids": [
+        "img_005",
+        "img_008",
+        "img_014",
+        "img_020",
+        "img_038",
+        "img_041",
+        "img_043",
+        "img_044",
+        "img_048",
+        "img_049"
+      ],
+      "relevant_files": [
+        "img_005.jpg",
+        "img_008.jpg",
+        "img_014.jpg",
+        "img_020.jpg",
+        "img_038.jpg",
+        "img_041.jpg",
+        "img_043.jpg",
+        "img_044.jpg",
+        "img_048.jpg",
+        "img_049.jpg"
+      ]
+    },
+    "q_10.png": {
+      "query_id": "q_10",
+      "class_name": "cabin",
+      "class_vi": "Nhà gỗ",
+      "similarity_group": "Nhóm 2: Khung cửa & mặt tiền gỗ (door-cabin)",
+      "split2_status": "unseen",
+      "relevant_ids": [
+        "img_006",
+        "img_021",
+        "img_024",
+        "img_025",
+        "img_030",
+        "img_031",
+        "img_034",
+        "img_036",
+        "img_037",
+        "img_050"
+      ],
+      "relevant_files": [
+        "img_006.jpg",
+        "img_021.jpg",
+        "img_024.jpg",
+        "img_025.jpg",
+        "img_030.jpg",
+        "img_031.jpg",
+        "img_034.jpg",
+        "img_036.jpg",
+        "img_037.jpg",
+        "img_050.jpg"
+      ]
+    }
+  },
+  "simple_id_map": {
+    "q_01": [
+      "img_006",
+      "img_021",
+      "img_024",
+      "img_025",
+      "img_030",
+      "img_031",
+      "img_034",
+      "img_036",
+      "img_037",
+      "img_050"
+    ],
+    "q_02": [
+      "img_011",
+      "img_015",
+      "img_016",
+      "img_019",
+      "img_023",
+      "img_026",
+      "img_032",
+      "img_033",
+      "img_040",
+      "img_042"
+    ],
+    "q_03": [
+      "img_003",
+      "img_004",
+      "img_010",
+      "img_013",
+      "img_017",
+      "img_022",
+      "img_035",
+      "img_045",
+      "img_046",
+      "img_047"
+    ],
+    "q_04": [
+      "img_001",
+      "img_002",
+      "img_007",
+      "img_009",
+      "img_012",
+      "img_018",
+      "img_027",
+      "img_028",
+      "img_029",
+      "img_039"
+    ],
+    "q_05": [
+      "img_003",
+      "img_004",
+      "img_010",
+      "img_013",
+      "img_017",
+      "img_022",
+      "img_035",
+      "img_045",
+      "img_046",
+      "img_047"
+    ],
+    "q_06": [
+      "img_001",
+      "img_002",
+      "img_007",
+      "img_009",
+      "img_012",
+      "img_018",
+      "img_027",
+      "img_028",
+      "img_029",
+      "img_039"
+    ],
+    "q_07": [
+      "img_005",
+      "img_008",
+      "img_014",
+      "img_020",
+      "img_038",
+      "img_041",
+      "img_043",
+      "img_044",
+      "img_048",
+      "img_049"
+    ],
+    "q_08": [
+      "img_011",
+      "img_015",
+      "img_016",
+      "img_019",
+      "img_023",
+      "img_026",
+      "img_032",
+      "img_033",
+      "img_040",
+      "img_042"
+    ],
+    "q_09": [
+      "img_005",
+      "img_008",
+      "img_014",
+      "img_020",
+      "img_038",
+      "img_041",
+      "img_043",
+      "img_044",
+      "img_048",
+      "img_049"
+    ],
+    "q_10": [
+      "img_006",
+      "img_021",
+      "img_024",
+      "img_025",
+      "img_030",
+      "img_031",
+      "img_034",
+      "img_036",
+      "img_037",
+      "img_050"
+    ]
+  }
+}

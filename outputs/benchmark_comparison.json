@@ -1,0 +1,944 @@
+{
+  "dataset": {
+    "gallery_size": 50,
+    "num_queries": 10,
+    "num_classes": 5,
+    "classes": [
+      "cabin",
+      "castle",
+      "church",
+      "door",
+      "skyscraper"
+    ]
+  },
+  "representations": {
+    "canny_hog": {
+      "key": "canny_hog",
+      "display_name": "Canny + HOG (Handcrafted CV)",
+      "category": "Handcrafted Edge & Gradient",
+      "description": "Loaded from offline cache",
+      "feature_dim": 1835,
+      "summary": {
+        "Hit@5_count": 7,
+        "num_queries": 10,
+        "Hit@5_str": "7/10",
+        "Hit@5": 70.0,
+        "P@1": 60.0,
+        "P@3": 46.67,
+        "P@5": 36.0,
+        "R@5": 18.0,
+        "MRR": 66.83,
+        "mAP": 39.39,
+        "gallery_index_ms": 225.41,
+        "avg_query_ms": 3.57,
+        "cache_search_ms": 3.36
+      },
+      "per_query": [
+        {
+          "query_id": "q_01",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_030",
+            "img_018",
+            "img_036",
+            "img_034",
+            "img_015"
+          ],
+          "top_k_scores": [
+            0.626,
+            0.603,
+            0.5999,
+            0.5906,
+            0.5898
+          ],
+          "top_k_hits": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "relevant_ids": [
+            "img_006",
+            "img_021",
+            "img_024",
+            "img_025",
+            "img_030",
+            "img_031",
+            "img_034",
+            "img_036",
+            "img_037",
+            "img_050"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 66.67,
+          "P@5": 60.0,
+          "R@5": 30.0,
+          "MRR": 100.0,
+          "AP": 55.76
+        },
+        {
+          "query_id": "q_02",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_023",
+            "img_016",
+            "img_032",
+            "img_047",
+            "img_010"
+          ],
+          "top_k_scores": [
+            0.6355,
+            0.5559,
+            0.5049,
+            0.4821,
+            0.4739
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "relevant_ids": [
+            "img_011",
+            "img_015",
+            "img_016",
+            "img_019",
+            "img_023",
+            "img_026",
+            "img_032",
+            "img_033",
+            "img_040",
+            "img_042"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 100.0,
+          "P@5": 60.0,
+          "R@5": 30.0,
+          "MRR": 100.0,
+          "AP": 62.81
+        },
+        {
+          "query_id": "q_03",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_050",
+            "img_009",
+            "img_047",
+            "img_039",
+            "img_046"
+          ],
+          "top_k_scores": [
+            0.5258,
+            0.5239,
+            0.5235,
+            0.5089,
+            0.4983
+          ],
+          "top_k_hits": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "relevant_ids": [
+            "img_003",
+            "img_004",
+            "img_010",
+            "img_013",
+            "img_017",
+            "img_022",
+            "img_035",
+            "img_045",
+            "img_046",
+            "img_047"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 0.0,
+          "P@3": 33.33,
+          "P@5": 40.0,
+          "R@5": 20.0,
+          "MRR": 33.33,
+          "AP": 34.99
+        },
+        {
+          "query_id": "q_04",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_032",
+            "img_019",
+            "img_023",
+            "img_011",
+            "img_010"
+          ],
+          "top_k_scores": [
+            0.6914,
+            0.5844,
+            0.5647,
+            0.5515,
+            0.551
+          ],
+          "top_k_hits": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "relevant_ids": [
+            "img_001",
+            "img_002",
+            "img_007",
+            "img_009",
+            "img_012",
+            "img_018",
+            "img_027",
+            "img_028",
+            "img_029",
+            "img_039"
+          ],
+          "Hit@5": 0.0,
+          "P@1": 0.0,
+          "P@3": 0.0,
+          "P@5": 0.0,
+          "R@5": 0.0,
+          "MRR": 12.5,
+          "AP": 20.41
+        },
+        {
+          "query_id": "q_05",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_004",
+            "img_011",
+            "img_010",
+            "img_023",
+            "img_009"
+          ],
+          "top_k_scores": [
+            0.5391,
+            0.5381,
+            0.528,
+            0.5239,
+            0.5178
+          ],
+          "top_k_hits": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "relevant_ids": [
+            "img_003",
+            "img_004",
+            "img_010",
+            "img_013",
+            "img_017",
+            "img_022",
+            "img_035",
+            "img_045",
+            "img_046",
+            "img_047"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 66.67,
+          "P@5": 40.0,
+          "R@5": 20.0,
+          "MRR": 100.0,
+          "AP": 43.45
+        },
+        {
+          "query_id": "q_06",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_009",
+            "img_018",
+            "img_011",
+            "img_032",
+            "img_040"
+          ],
+          "top_k_scores": [
+            0.4945,
+            0.4936,
+            0.4787,
+            0.4679,
+            0.4673
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "relevant_ids": [
+            "img_001",
+            "img_002",
+            "img_007",
+            "img_009",
+            "img_012",
+            "img_018",
+            "img_027",
+            "img_028",
+            "img_029",
+            "img_039"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 66.67,
+          "P@5": 40.0,
+          "R@5": 20.0,
+          "MRR": 100.0,
+          "AP": 42.76
+        },
+        {
+          "query_id": "q_07",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_020",
+            "img_019",
+            "img_038",
+            "img_004",
+            "img_011"
+          ],
+          "top_k_scores": [
+            0.6147,
+            0.6128,
+            0.6035,
+            0.5783,
+            0.5768
+          ],
+          "top_k_hits": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "relevant_ids": [
+            "img_005",
+            "img_008",
+            "img_014",
+            "img_020",
+            "img_038",
+            "img_041",
+            "img_043",
+            "img_044",
+            "img_048",
+            "img_049"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 66.67,
+          "P@5": 40.0,
+          "R@5": 20.0,
+          "MRR": 100.0,
+          "AP": 38.27
+        },
+        {
+          "query_id": "q_08",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_028",
+            "img_022",
+            "img_046",
+            "img_009",
+            "img_050"
+          ],
+          "top_k_scores": [
+            0.5787,
+            0.5729,
+            0.5684,
+            0.5668,
+            0.5648
+          ],
+          "top_k_hits": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "relevant_ids": [
+            "img_011",
+            "img_015",
+            "img_016",
+            "img_019",
+            "img_023",
+            "img_026",
+            "img_032",
+            "img_033",
+            "img_040",
+            "img_042"
+          ],
+          "Hit@5": 0.0,
+          "P@1": 0.0,
+          "P@3": 0.0,
+          "P@5": 0.0,
+          "R@5": 0.0,
+          "MRR": 12.5,
+          "AP": 18.19
+        },
+        {
+          "query_id": "q_09",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_011",
+            "img_028",
+            "img_009",
+            "img_004",
+            "img_039"
+          ],
+          "top_k_scores": [
+            0.7226,
+            0.7137,
+            0.6995,
+            0.6956,
+            0.6919
+          ],
+          "top_k_hits": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "relevant_ids": [
+            "img_005",
+            "img_008",
+            "img_014",
+            "img_020",
+            "img_038",
+            "img_041",
+            "img_043",
+            "img_044",
+            "img_048",
+            "img_049"
+          ],
+          "Hit@5": 0.0,
+          "P@1": 0.0,
+          "P@3": 0.0,
+          "P@5": 0.0,
+          "R@5": 0.0,
+          "MRR": 10.0,
+          "AP": 18.37
+        },
+        {
+          "query_id": "q_10",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_021",
+            "img_024",
+            "img_014",
+            "img_034",
+            "img_030"
+          ],
+          "top_k_scores": [
+            0.6706,
+            0.666,
+            0.6212,
+            0.6206,
+            0.6194
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "relevant_ids": [
+            "img_006",
+            "img_021",
+            "img_024",
+            "img_025",
+            "img_030",
+            "img_031",
+            "img_034",
+            "img_036",
+            "img_037",
+            "img_050"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 66.67,
+          "P@5": 80.0,
+          "R@5": 40.0,
+          "MRR": 100.0,
+          "AP": 58.86
+        }
+      ]
+    },
+    "lora_clip": {
+      "key": "lora_clip",
+      "display_name": "Trained Asymmetric LoRA-CLIP (VLM)",
+      "category": "Deep VLM Domain-Adapted",
+      "description": "Loaded from offline cache",
+      "feature_dim": 512,
+      "summary": {
+        "Hit@5_count": 10,
+        "num_queries": 10,
+        "Hit@5_str": "10/10",
+        "Hit@5": 100.0,
+        "P@1": 100.0,
+        "P@3": 90.0,
+        "P@5": 86.0,
+        "R@5": 43.0,
+        "MRR": 100.0,
+        "mAP": 84.6,
+        "gallery_index_ms": 985.16,
+        "avg_query_ms": 9.89,
+        "cache_search_ms": 1.94
+      },
+      "per_query": [
+        {
+          "query_id": "q_01",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_021",
+            "img_034",
+            "img_030",
+            "img_050",
+            "img_036"
+          ],
+          "top_k_scores": [
+            0.449,
+            0.4316,
+            0.4308,
+            0.4206,
+            0.4195
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "relevant_ids": [
+            "img_006",
+            "img_021",
+            "img_024",
+            "img_025",
+            "img_030",
+            "img_031",
+            "img_034",
+            "img_036",
+            "img_037",
+            "img_050"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 100.0,
+          "P@5": 100.0,
+          "R@5": 50.0,
+          "MRR": 100.0,
+          "AP": 98.09
+        },
+        {
+          "query_id": "q_02",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_019",
+            "img_040",
+            "img_023",
+            "img_032",
+            "img_026"
+          ],
+          "top_k_scores": [
+            0.5361,
+            0.5169,
+            0.471,
+            0.4639,
+            0.414
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "relevant_ids": [
+            "img_011",
+            "img_015",
+            "img_016",
+            "img_019",
+            "img_023",
+            "img_026",
+            "img_032",
+            "img_033",
+            "img_040",
+            "img_042"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 100.0,
+          "P@5": 100.0,
+          "R@5": 50.0,
+          "MRR": 100.0,
+          "AP": 100.0
+        },
+        {
+          "query_id": "q_03",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_022",
+            "img_035",
+            "img_045",
+            "img_017",
+            "img_046"
+          ],
+          "top_k_scores": [
+            0.558,
+            0.5335,
+            0.502,
+            0.4984,
+            0.4923
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "relevant_ids": [
+            "img_003",
+            "img_004",
+            "img_010",
+            "img_013",
+            "img_017",
+            "img_022",
+            "img_035",
+            "img_045",
+            "img_046",
+            "img_047"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 100.0,
+          "P@5": 100.0,
+          "R@5": 50.0,
+          "MRR": 100.0,
+          "AP": 100.0
+        },
+        {
+          "query_id": "q_04",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_012",
+            "img_011",
+            "img_001",
+            "img_020",
+            "img_007"
+          ],
+          "top_k_scores": [
+            0.5028,
+            0.48,
+            0.4783,
+            0.4773,
+            0.4767
+          ],
+          "top_k_hits": [
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "relevant_ids": [
+            "img_001",
+            "img_002",
+            "img_007",
+            "img_009",
+            "img_012",
+            "img_018",
+            "img_027",
+            "img_028",
+            "img_029",
+            "img_039"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 66.67,
+          "P@5": 60.0,
+          "R@5": 30.0,
+          "MRR": 100.0,
+          "AP": 59.81
+        },
+        {
+          "query_id": "q_05",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_022",
+            "img_045",
+            "img_047",
+            "img_017",
+            "img_046"
+          ],
+          "top_k_scores": [
+            0.6016,
+            0.6003,
+            0.5757,
+            0.5641,
+            0.5623
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "relevant_ids": [
+            "img_003",
+            "img_004",
+            "img_010",
+            "img_013",
+            "img_017",
+            "img_022",
+            "img_035",
+            "img_045",
+            "img_046",
+            "img_047"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 100.0,
+          "P@5": 100.0,
+          "R@5": 50.0,
+          "MRR": 100.0,
+          "AP": 100.0
+        },
+        {
+          "query_id": "q_06",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_002",
+            "img_007",
+            "img_012",
+            "img_027",
+            "img_001"
+          ],
+          "top_k_scores": [
+            0.6723,
+            0.6347,
+            0.6005,
+            0.5815,
+            0.5741
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "relevant_ids": [
+            "img_001",
+            "img_002",
+            "img_007",
+            "img_009",
+            "img_012",
+            "img_018",
+            "img_027",
+            "img_028",
+            "img_029",
+            "img_039"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 100.0,
+          "P@5": 100.0,
+          "R@5": 50.0,
+          "MRR": 100.0,
+          "AP": 98.33
+        },
+        {
+          "query_id": "q_07",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_044",
+            "img_020",
+            "img_049",
+            "img_014",
+            "img_043"
+          ],
+          "top_k_scores": [
+            0.5296,
+            0.5259,
+            0.497,
+            0.4766,
+            0.4587
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "relevant_ids": [
+            "img_005",
+            "img_008",
+            "img_014",
+            "img_020",
+            "img_038",
+            "img_041",
+            "img_043",
+            "img_044",
+            "img_048",
+            "img_049"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 100.0,
+          "P@5": 100.0,
+          "R@5": 50.0,
+          "MRR": 100.0,
+          "AP": 87.26
+        },
+        {
+          "query_id": "q_08",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_011",
+            "img_042",
+            "img_007",
+            "img_027",
+            "img_001"
+          ],
+          "top_k_scores": [
+            0.5153,
+            0.4872,
+            0.4579,
+            0.4416,
+            0.4348
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "relevant_ids": [
+            "img_011",
+            "img_015",
+            "img_016",
+            "img_019",
+            "img_023",
+            "img_026",
+            "img_032",
+            "img_033",
+            "img_040",
+            "img_042"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 66.67,
+          "P@5": 40.0,
+          "R@5": 20.0,
+          "MRR": 100.0,
+          "AP": 38.94
+        },
+        {
+          "query_id": "q_09",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_044",
+            "img_020",
+            "img_011",
+            "img_043",
+            "img_001"
+          ],
+          "top_k_scores": [
+            0.522,
+            0.4958,
+            0.492,
+            0.482,
+            0.4751
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "relevant_ids": [
+            "img_005",
+            "img_008",
+            "img_014",
+            "img_020",
+            "img_038",
+            "img_041",
+            "img_043",
+            "img_044",
+            "img_048",
+            "img_049"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 66.67,
+          "P@5": 60.0,
+          "R@5": 30.0,
+          "MRR": 100.0,
+          "AP": 63.61
+        },
+        {
+          "query_id": "q_10",
+          "excluded_ids": [],
+          "top_k_ids": [
+            "img_024",
+            "img_036",
+            "img_021",
+            "img_037",
+            "img_006"
+          ],
+          "top_k_scores": [
+            0.5646,
+            0.5464,
+            0.5453,
+            0.5178,
+            0.5117
+          ],
+          "top_k_hits": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "relevant_ids": [
+            "img_006",
+            "img_021",
+            "img_024",
+            "img_025",
+            "img_030",
+            "img_031",
+            "img_034",
+            "img_036",
+            "img_037",
+            "img_050"
+          ],
+          "Hit@5": 100.0,
+          "P@1": 100.0,
+          "P@3": 100.0,
+          "P@5": 100.0,
+          "R@5": 50.0,
+          "MRR": 100.0,
+          "AP": 100.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "gallery_count": 50,
+  "query_count": 10,
+  "dataset_source": "The Sketchy Database (Sangkloy et al., ACM SIGGRAPH 2016)",
+  "classes": [
+    {
+      "class_name": "castle",
+      "class_vi": "Lâu đài",
+      "similarity_group": "Nhóm 1: Kiến trúc cao tầng / tháp (castle-skyscraper-church)",
+      "split2_status": "seen",
+      "gallery_ids": [
+        "img_005",
+        "img_008",
+        "img_014",
+        "img_020",
+        "img_038",
+        "img_041",
+        "img_043",
+        "img_044",
+        "img_048",
+        "img_049"
+      ]
+    },
+    {
+      "class_name": "skyscraper",
+      "class_vi": "Tòa nhà chọc trời",
+      "similarity_group": "Nhóm 1: Kiến trúc cao tầng / tháp (castle-skyscraper-church)",
+      "split2_status": "unseen",
+      "gallery_ids": [
+        "img_003",
+        "img_004",
+        "img_010",
+        "img_013",
+        "img_017",
+        "img_022",
+        "img_035",
+        "img_045",
+        "img_046",
+        "img_047"
+      ]
+    },
+    {
+      "class_name": "church",
+      "class_vi": "Nhà thờ",
+      "similarity_group": "Nhóm 1: Kiến trúc cao tầng / tháp (castle-skyscraper-church)",
+      "split2_status": "seen",
+      "gallery_ids": [
+        "img_001",
+        "img_002",
+        "img_007",
+        "img_009",
+        "img_012",
+        "img_018",
+        "img_027",
+        "img_028",
+        "img_029",
+        "img_039"
+      ]
+    },
+    {
+      "class_name": "door",
+      "class_vi": "Cánh cửa",
+      "similarity_group": "Nhóm 2: Khung cửa & mặt tiền gỗ (door-cabin)",
+      "split2_status": "unseen",
+      "gallery_ids": [
+        "img_011",
+        "img_015",
+        "img_016",
+        "img_019",
+        "img_023",
+        "img_026",
+        "img_032",
+        "img_033",
+        "img_040",
+        "img_042"
+      ]
+    },
+    {
+      "class_name": "cabin",
+      "class_vi": "Nhà gỗ",
+      "similarity_group": "Nhóm 2: Khung cửa & mặt tiền gỗ (door-cabin)",
+      "split2_status": "unseen",
+      "gallery_ids": [
+        "img_006",
+        "img_021",
+        "img_024",
+        "img_025",
+        "img_030",
+        "img_031",
+        "img_034",
+        "img_036",
+        "img_037",
+        "img_050"
+      ]
+    }
+  ]
+}

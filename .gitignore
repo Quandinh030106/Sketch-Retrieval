@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights & archives (too large / generated for submission)
+checkpoints/*.pt
+*.zip
+
+# Generated Hugging Face Space mirror (duplicate of app files)
+deploy_hf_space/
+
+# Environment & OS
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db
